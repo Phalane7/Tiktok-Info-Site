@@ -1,0 +1,340 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px 10%;
+    overflow: hidden;
+    position: relative;
+}
+nav{
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 140px;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+}
+.login-btn{
+    text-decoration: none;
+    color: #333;
+    margin-right: 15px;
+    font-weight: 400;
+}
+.btn{
+    display: inline-block;
+    padding: 14px 40px;
+    color: #fff  ;
+    background-image: linear-gradient(45deg, #df4881, #c430d7);
+    font-size: 14px;
+    border-radius: 30px;
+    border-top-right-radius: 0;
+    transition: 0.5s;
+}
+.login-btn, .btn {
+    position: relative;
+    z-index: 20;
+    cursor: pointer;
+}
+.content{
+    margin-top: 10%;
+    max-width: 600px;
+}
+.content h1{
+    font-size: 70px;
+    color: #222;
+}
+.content p{
+    margin: 0px 0 30px;
+    color: #333;
+    animation-delay: 0.5s;
+}
+.content .btn{
+    padding: 15px 80px;
+    font-size: 16px;
+    animation-delay: 1s;
+}
+.btn:hover{
+    border-top-right-radius: 30px;
+}
+
+.feature-img {
+    width: 530px;
+    position: absolute;
+    bottom: 50px;   
+    right: 10%;
+}
+.feature-img.anim{
+    animation-delay: 1.5s;
+}
+.anim{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.5s linear forwards;
+}
+@keyframes moveup{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+.feat{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+.feat p{
+    color: darkgrey;
+}
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;  
+    color: black;
+}
+.videos-col{
+    flex-basis: 30%;
+    border-radius: 30px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+     background-image: linear-gradient(45deg, #df4881, #c430d7);
+}
+.videos-col video {
+    width: 100%;          /* makes it fit nicely inside the column */
+    max-width: 250px;     /* controls how small you want it */
+    border-radius: 20px;  /* rounded corners */
+
+}
+.feat2 {
+    display: flex;
+    justify-content: flex-end;
+    
+}
+.feat2 h1{
+    text-align: center;
+}
+.reviews {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.reviews-col {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    background-image: linear-gradient(45deg, #ec74a2, #e28aed);
+    cursor: pointer;
+}
+
+.reviews-col img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviews-col div {
+    flex: 1;
+}
+
+.reviews-col p {
+    font-size: 14px;
+    color: black;
+    line-height: 1.5;
+}
+
+.reviews-col h3 {
+    margin-top: 10px;
+    font-size: 16px;
+    color: black;
+}
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+
+}
+
+.fa-heart{
+    color: red;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+.install{
+    width: 30%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+
+
+
+.install {
+    padding: 50px 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.row3 {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Card style */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h4 {
+    margin-bottom: 15px;
+}
+
+ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Blue numbers */
+li::marker {
+    color: blue;
+    font-weight: bold;
+}
+.header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), url(privacyback.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+nav img {
+    width: 40px;
+    height: auto;
+}
+
+nav h4 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+.row5{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;  
+    color: black;
+}
+.pic-col{
+    flex-basis: 30%;
+    border-radius: 30px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+     background-image: linear-gradient(45deg, #df4881, #0b030b);
+}
+.pic-col img{
+    width: 100%;          /* makes it fit nicely inside the column */
+    max-width: 250px;     /* controls how small you want it */
+    border-radius: 20px; 
+}
+.another {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.another img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+/* THIS is the key part */
+.another .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.another h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.another p {
+    color: white;
+}
+
+.accounts{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;  
+    color: black;
+}
+.accountswit p{
+    color: darkgrey;
+}
+.visible{
+    text-align: center;
+}
+.direct {
+    display: flex;
+    justify-content: flex-end;  /* pushes content to the right */
+}
+
+.direct-col {
+    width: 60%;   /* controls how wide the text block is */
+    color: black;
+}
